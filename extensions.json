@@ -55,11 +55,11 @@
             "id": "roxy",
             "repo": "https://github.com/Liongrass/roxy_extension",
             "name": "Roxy",
-            "version": "0.9",
+            "version": "0.10",
             "short_description": "Create truly static LNURLs without regrets.",
             "icon": "https://raw.githubusercontent.com/Liongrass/roxy-extension/refs/heads/master/assets/icon.png",
-            "archive": "https://github.com/Liongrass/roxy-extension/archive/refs/tags/v0.9.zip",
-            "hash": "76cc1270cf9371fcc2d2d02f14e76d339cb651b32a974ea02eec79c9aa16893d"
+            "archive": "https://github.com/Liongrass/roxy-extension/archive/refs/tags/v0.10.zip",
+            "hash": "cc2e091416a2f13b147086f156a7172ea5f3dde661b58120754f8fec493b33d2"
         }
     ]
 }
